@@ -66,3 +66,29 @@ logs/
 # Environment
 .env
 .env.local
+
+# Local development configuration
+.dev-config.json
+
+# Frontend environment files and generated output
+frontend/.env*
+!frontend/.env.example
+frontend/.vite/
+
+# Python caches and local environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+
+# Build, coverage, and tool output
+dist/
+build/
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
